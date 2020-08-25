@@ -1,0 +1,1 @@
+A site for my notes and thoughts on IT and GIS
