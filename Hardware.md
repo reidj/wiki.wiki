@@ -1,0 +1,1 @@
+Hardware documentation for my experiences running linux on existing and potential new hardware.
